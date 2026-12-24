@@ -65,6 +65,6 @@
 
 ## Certifications
 
-**[Claude Certified Architect – Professional](https://www.credly.com/badges/f4ae0f5a-cb03-4afe-94fd-9e63b9a212be)** · **[Claude Certified Developer – Foundations](https://www.credly.com/badges/b2dd541b-c710-4fa9-a08f-7a969cb42993)** · [Google Professional Cloud Developer](https://www.credly.com/badges/44f6b7e3-9e8e-4d74-83af-df621f675fa2) · [Google Generative AI Leader](https://www.credly.com/badges/12aae832-2cc2-49d7-89af-2b3edcffd8e0) · Build with Gemini
+**[Claude Certified Architect – Professional](https://www.credly.com/badges/f4ae0f5a-cb03-4afe-94fd-9e63b9a212be)** · **[Claude Certified Developer – Foundations](https://www.credly.com/badges/b2dd541b-c710-4fa9-a08f-7a969cb42993)** · [Google Professional Cloud Developer](https://www.credly.com/badges/44f6b7e3-9e8e-4d74-83af-df621f675fa2) · [Google Generative AI Leader](https://www.credly.com/badges/12aae832-2cc2-49d7-89af-2b3edcffd8e0) · [Build with Gemini](https://www.credly.com/badges/249c4ce8-7250-4837-b91d-cf914da8d250) · [+8 Google Cloud skill badges (ADK agents, Model Garden, Vertex AI Search, Kubernetes, Apigee, Cloud Run, Firebase) on Credly](https://www.credly.com/users/harsha-palli/badges)
 
 *Open to Forward Deployed Engineer, Java Full Stack and Java Developer roles.*
