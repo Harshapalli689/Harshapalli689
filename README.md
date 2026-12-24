@@ -44,6 +44,13 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshapalli689&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
 </p>
 
+## 🤖 AI in my engineering work
+
+- **AI code review agent:** automated PR review for standards, defects, security/performance risks and test gaps.
+- **AI code development agent:** turns problem statements into planned, drafted implementations and tests for engineer review.
+- **Chatbot integration for client applications:** grounded LLM assistants (RAG) embedded in customer-facing apps.
+- **Multi-agent systems:** planner / worker / reviewer agents with tool use and MCP.
+
 ## Highlights
 
 - Cut API latency by **35%** and improved delivery visibility by **40%** through PostgreSQL query and index tuning on a real-time GPS tracking platform.
@@ -58,6 +65,6 @@
 
 ## Certifications
 
-Google Professional Cloud Developer · Google Generative AI Leader · Build with Gemini · Claude (Anthropic) · Agentic AI
+**Claude Certified Architect** · **Claude Developer Certification** · Google Professional Cloud Developer · Google Generative AI Leader · Build with Gemini · Agentic AI
 
 *Open to Forward Deployed Engineer, Java Full Stack and Java Developer roles.*
