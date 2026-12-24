@@ -24,16 +24,17 @@
 
 | Area | Stack |
 |---|---|
-| **AI / LLM** | Claude API, Gemini API, RAG, embeddings, vector databases, tool use, multi-agent orchestration, prompt engineering |
-| **Backend** | Java 17/21, Spring Boot, Spring Security, OAuth2/JWT, JPA/Hibernate, REST, Microservices, Kafka |
-| **Frontend** | React, TypeScript, JavaScript |
-| **Cloud & DevOps** | Google Cloud (Cloud Run, Pub/Sub), AWS, Docker, Kubernetes, GitHub Actions, Jenkins |
+| **AI / LLM** | Claude API (Anthropic SDK), Gemini API, RAG, embeddings, ChromaDB, TF-IDF retrieval, tool use, multi-agent orchestration, prompt engineering |
+| **Python** | Flask REST APIs, LLM integration, SQLite, scikit-learn, pytest, RBAC auth, automation & reporting scripts |
+| **Backend** | Java 17/21, Spring Boot, Spring Security, OAuth2/JWT, JPA/Hibernate, jOOQ, WebFlux, Spring Retry, Caching, REST, Microservices, Kafka, Gradle |
+| **Frontend** | React, TypeScript, JavaScript, React Native, MUI, Redux, React Query, Mapbox |
+| **Cloud & DevOps** | Google Cloud (Cloud Run, Pub/Sub), AWS, Docker, Kubernetes, GitHub Actions, Jenkins, Firebase, AWS Cognito, LaunchDarkly |
 | **Data & Observability** | PostgreSQL, Redis, MongoDB, New Relic, Grafana, K6 |
 
 ## Tech
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,postgres,redis,mongodb,kafka,docker,kubernetes,gcp,aws,githubactions,jenkins,grafana,python&perline=9" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,flask,react,ts,js,postgres,redis,mongodb,kafka,docker,kubernetes,gcp,aws,githubactions,jenkins,grafana,python&perline=9" alt="tech stack" />
 </p>
 
 ## GitHub stats
