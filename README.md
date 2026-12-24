@@ -1,10 +1,24 @@
-# Hi, I'm Harsha Palli 👋
+<div align="center">
 
-**Software Engineer | Java & Spring Boot | GenAI, RAG & Multi-Agent Systems (Claude, Gemini)**
+# Harsha Palli
+
+### Software Engineer · Java & Spring Boot · GenAI, RAG & Multi-Agent Systems
+
+![Java](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+[🌐 Portfolio](https://harshapalli689.github.io) · [💼 LinkedIn](https://linkedin.com/in/harsha-palli) · [✉️ Email](mailto:harshapalli.work@gmail.com)
+
+</div>
+
+---
 
 ~3 years at Tata Consultancy Services building production Java/Spring Boot microservices and React/TypeScript apps on Google Cloud. I build RAG pipelines and agentic AI systems with Claude and Gemini, and I enjoy working directly with customers to turn requirements into shipped, measurable solutions.
 
-📍 Hyderabad, India · 💼 [LinkedIn](https://linkedin.com/in/harsha-palli) · ✉️ harshapalli.work@gmail.com
+📍 Hyderabad, India
 
 ## What I work with
 
@@ -15,6 +29,19 @@
 | **Frontend** | React, TypeScript, JavaScript |
 | **Cloud & DevOps** | Google Cloud (Cloud Run, Pub/Sub), AWS, Docker, Kubernetes, GitHub Actions, Jenkins |
 | **Data & Observability** | PostgreSQL, Redis, MongoDB, New Relic, Grafana, K6 |
+
+## Tech
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,postgres,redis,mongodb,kafka,docker,kubernetes,gcp,aws,githubactions,jenkins,grafana,python&perline=9" alt="tech stack" />
+</p>
+
+## GitHub stats
+
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Harshapalli689&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshapalli689&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+</p>
 
 ## Highlights
 
