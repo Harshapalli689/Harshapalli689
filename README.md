@@ -24,7 +24,7 @@
 
 | Area | Stack |
 |---|---|
-| **AI / LLM** | Claude API (Anthropic SDK), Gemini API, RAG, embeddings, ChromaDB, TF-IDF retrieval, tool use, multi-agent orchestration, prompt engineering |
+| **AI / LLM** | Claude API (Anthropic SDK), Gemini API, RAG, LangChain, LangGraph, semantic search, vector embeddings (sentence-transformers), ChromaDB vector DB, hybrid retrieval, tool use, MCP, multi-agent systems, prompt engineering |
 | **Python** | Flask REST APIs, LLM integration, SQLite, scikit-learn, pytest, RBAC auth, automation & reporting scripts |
 | **Backend** | Java 17/21, Spring Boot, Spring Security, OAuth2/JWT, JPA/Hibernate, jOOQ, WebFlux, Spring Retry, Caching, REST, Microservices, Kafka, Gradle |
 | **Frontend** | React, TypeScript, JavaScript, React Native, MUI, Redux, React Query, Mapbox |
