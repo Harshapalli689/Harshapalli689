@@ -10,7 +10,7 @@
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-[🌐 Portfolio](https://harshapalli689.github.io) · [💼 LinkedIn](https://linkedin.com/in/harsha-palli) · [✉️ Email](mailto:harshapalli.work@gmail.com)
+[🌐 Portfolio](https://harshapalli689.github.io) · [💼 LinkedIn](https://linkedin.com/in/harsha-palli) · [📄 Resume](https://harshapalli689.github.io/assets/Harsha_Palli_Resume.pdf) · [✉️ Email](mailto:harshapalli.work@gmail.com)
 
 </div>
 
