@@ -60,7 +60,7 @@
 
 ## Projects
 
-- **ClauseWise – Vendor Contract Reviewer (RAG + Claude):** playbook-grounded clause risk scoring, redline suggestions and a review copilot. Flask, React, ChromaDB / TF-IDF retrieval, Anthropic API. *(Repository being prepared for public release.)*
+- **[ClauseWise – Vendor Contract Reviewer (RAG + Claude)](https://github.com/Harshapalli689/clausewise-contract-reviewer):** playbook-grounded clause risk scoring, redline suggestions and a review copilot. Flask, React, ChromaDB / TF-IDF retrieval, Anthropic API. *(Repository being prepared for public release.)*
 - **AI Voice-Enabled E-Commerce App:** voice-driven shopping with Gemini, React Native and Spring Boot.
 
 ## Certifications
